@@ -8,11 +8,11 @@
 
 stdenv.mkDerivation rec {
   pname = "waterfox";
-  version = "6.7.9";
+  version = "6.7.10";
 
   src = fetchurl {
     url = "https://cdn.waterfox.com/waterfox/releases/${version}/Linux_x86_64/waterfox-${version}.tar.bz2";
-    hash = "sha256-tSjMpelqLZZ2sCEnfBy2MvnhDb+ifoRYZieHVODIxbY=";
+    hash = "sha256-4isA7CxStT2NgnkUcqDn02yC7o74j3qmwRJXdFOqrrc=";
   };
 
   nativeBuildInputs = [
